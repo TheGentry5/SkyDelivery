@@ -7,6 +7,13 @@
         values (#{name}, #{categoryId}, #{price}, #{image}, #{description}, #{status}, now(), now(), #{createUser}, #{updateUser})
     </insert>
 
+    <delete id="deleteByIds">
+        delete from dish where id in
+        <foreach collection="ids" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+
     <select id="pageQuery" resultType="com.sky.vo.DishVO">
         SELECT d.*, c.name as categoryName FROM dish d LEFT OUTER JOIN category c ON d.category_id = c.id
         <where>
