@@ -48,19 +48,24 @@ sky:
     user-ttl: 7200000
     user-token-name: authentication
 
-alioss:
-  endpoint: ${sky.alioss.endpoint}
-  access-key-id: ${sky.alioss.access-key-id}
-  access-key-secret: ${sky.alioss.access-key-secret}
-  bucket-name: ${sky.alioss.bucket-name}
+  alioss:
+    endpoint: ${sky.alioss.endpoint}
+    access-key-id: ${sky.alioss.access-key-id}
+    access-key-secret: ${sky.alioss.access-key-secret}
+    bucket-name: ${sky.alioss.bucket-name}
 
-wechat:
-  appid: ${sky.wechat.appid}
-  secret: ${sky.wechat.secret}
-  mchid: ${sky.wechat.mchid}
-  mchSerialNo: ${sky.wechat.mch-serial-no}
-  privateKeyFilePath: ${sky.wechat.private-key-file-path}
-  apiV3Key: ${sky.wechat.api-v3-key}
-  weChatPayCertFilePath: ${sky.wechat.we-chat-pay-cert-file-path}
-  notifyUrl: ${sky.wechat.notify-url}
-  refundNotifyUrl: ${sky.wechat.refund-notify-url}
+  wechat:
+    appid: ${sky.wechat.appid}
+    secret: ${sky.wechat.secret}
+    mchid: ${sky.wechat.mchid}
+    mchSerialNo: ${sky.wechat.mch-serial-no}
+    privateKeyFilePath: ${sky.wechat.private-key-file-path}
+    apiV3Key: ${sky.wechat.api-v3-key}
+    weChatPayCertFilePath: ${sky.wechat.we-chat-pay-cert-file-path}
+    notifyUrl: ${sky.wechat.notify-url}
+    refundNotifyUrl: ${sky.wechat.refund-notify-url}
+
+  shop:
+    address: 广东省广州市光明区光明街150号
+  baidu:
+    ak: MsrMMvpXXFT0bUrhq5lrUZKpB1Tjs12v
