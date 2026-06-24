@@ -1,7 +1,10 @@
 server:
   port: 8080
+  shutdown: graceful # 优雅关闭，等待处理中的请求完成
 
 spring:
+  lifecycle:
+    timeout-per-shutdown-phase: 30s     # 关闭阶段最大等待时间
   profiles:
     active: dev
   main:
@@ -66,6 +69,6 @@ sky:
     refundNotifyUrl: ${sky.wechat.refund-notify-url}
 
   shop:
-    address: 广东省广州市光明区光明街150号
+    address: 广东省广州市从化区鳌头镇前路26号
   baidu:
-    ak: MsrMMvpXXFT0bUrhq5lrUZKpB1Tjs12v
+    ak: 6pgls93xgLwABVIPZjiDT3XS8p9WqhJw

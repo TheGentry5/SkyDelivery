@@ -45,6 +45,11 @@ public class AddressBookController {
         return Result.success();
     }
 
+    /**
+     * 查询地址
+     * @param id
+     * @return
+     */
     @GetMapping("/{id}")
     @ApiOperation("根据id查询地址")
     public Result<AddressBook> getById(@PathVariable Long id) {
