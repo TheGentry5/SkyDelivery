@@ -1,10 +1,7 @@
 server:
   port: 8080
-  shutdown: graceful # 优雅关闭，等待处理中的请求完成
 
 spring:
-  lifecycle:
-    timeout-per-shutdown-phase: 30s     # 关闭阶段最大等待时间
   profiles:
     active: dev
   main:
