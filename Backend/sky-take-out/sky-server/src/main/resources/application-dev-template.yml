@@ -1,0 +1,31 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: sky_take_out
+    username: root
+    password: password
+
+  redis:
+    host: localhost
+    port: 6379
+    password: password
+    database: 0
+
+  alioss:
+    endpoint: oss-cn-beijing.aliyuncs.com
+    access-key-id: keyid
+    access-key-secret: keysecret
+    bucket-name: sky-file0
+
+  wechat:
+    appid: appid
+    secret: secret
+    mchid: null
+    mchSerialNo: null
+    privateKeyFilePath: null
+    apiV3Key: null
+    weChatPayCertFilePath: null
+    notifyUrl: https://2a974db8.r8.cpolar.cn/notify/paySuccess
+    refundNotifyUrl: https://2a974db8.r8.cpolar.cn/notify/refundSuccess
